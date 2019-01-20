@@ -1,5 +1,5 @@
 * „Pokemon Go“ for Blockchain
- * Combining virtual world with real world (including location data and exchange or physical items)
+- Combining virtual world with real world (including location data and exchange or physical items)
  * Gaming experience
 Networking & socializing
 New way of product placement
